@@ -1,0 +1,5 @@
+id,name,start_time,end_time,mirror_of
+1,Morning,7:00:00,13:00:00,
+2,Afternoon,13:00:00,19:00:00,
+3,Evening,19:00:00,1:00:00,1
+4,Overnight,1:00:00,7:00:00,2

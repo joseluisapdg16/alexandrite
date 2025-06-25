@@ -83,11 +83,11 @@ CREATE TABLE slot_templates (
 
 -- 9) Ad slots (fixed breaks per channel & period)
 CREATE TABLE ad_slots (
-  id           SERIAL      PRIMARY KEY,
-  channel_id   TEXT        NOT NULL REFERENCES channels(id),
-  period_id    INT         NOT NULL REFERENCES periods(id),
-  offset       INT         NOT NULL,      -- seconds from period start
-  duration     INT         NOT NULL,      -- seconds of ad break
-  created_at   TIMESTAMPTZ DEFAULT now()
+  id            SERIAL      PRIMARY KEY,
+  channel_id    TEXT        NOT NULL REFERENCES channels(id),
+  period_id     INT         NOT NULL REFERENCES periods(id),
+  offset_time   TIME        NOT NULL,      -- e.g. '07:30:00'
+  duration      INT         NOT NULL,      -- still in seconds
+  created_at    TIMESTAMPTZ DEFAULT now()
 );
 
