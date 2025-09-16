@@ -1,3 +1,71 @@
-id,slug,tittle,description,metadata,min_slots,max_slots,priority
-1,ben-10,Ben 10,xxx,"""{\""genre\"":\""animation\""}""",,,
-2,ben-10-af,Ben 10 Alien Force,xxx,"""{\""genre\"":\""animation\""}""",,,
+id,slug,tittle,description,metadata
+1,ben-10,Ben 10,xxx,"""{\""genre\"":\""animation\""}"""
+2,ben-10-af,Ben 10 Alien Force,xxx,"""{\""genre\"":\""animation\""}"""
+3,ben-10-ua,Ben 10 Ultimate Alien,xxx,"""{\""genre\"":\""animation\""}"""
+4,marsupilami,Marsupilami,xxx,"""{\""genre\"":\""animation\""}"""
+5,oliver-benji,Oliver y Benji,xxx,"""{\""genre\"":\""animation\""}"""
+6,supercampeones,SuperCampeones,xxx,"""{\""genre\"":\""animation\""}"""
+7,heidi,Heidi,xxx,"""{\""genre\"":\""animation\""}"""
+8,lucky-luke,Lucky Luke,xxx,"""{\""genre\"":\""animation\""}"""
+9,doraemon,Doraemon,xxx,"""{\""genre\"":\""animation\""}"""
+10,slam-dunk,Slam Dunk,xxx,"""{\""genre\"":\""animation\""}"""
+11,sakura-cartas,Sakura Cazadora de Cartas,xxx,"""{\""genre\"":\""animation\""}"""
+12,david-gnomo,David El Gnomo,xxx,"""{\""genre\"":\""animation\""}"""
+13,vicky-vikingo,Vicky el Vikingo,xxx,"""{\""genre\"":\""animation\""}"""
+14,rantaro-ninja,Rantaro Ninja Boy,xxx,"""{\""genre\"":\""animation\""}"""
+15,mosqueperros,D’Artacan Y Los Tres Mosqueperros,xxx,"""{\""genre\"":\""animation\""}"""
+16,willy-fog,La vuelta al mundo de Willy Fog,xxx,"""{\""genre\"":\""animation\""}"""
+17,willy-fog-2,Willy Fog 2,xxx,"""{\""genre\"":\""animation\""}"""
+18,picapiedra,Los Picapiedra,xxx,"""{\""genre\"":\""animation\""}"""
+19,keroro,Sargento Keroro,xxx,"""{\""genre\"":\""animation\""}"""
+20,slayers,Reena y Gaudi,xxx,"""{\""genre\"":\""animation\""}"""
+21,kochikame,Kochikame,xxx,"""{\""genre\"":\""animation\""}"""
+22,marchen-awakens,Märchen Awakens Romance,xxx,"""{\""genre\"":\""animation\""}"""
+23,ninja-hattori,Ninja Hattori,xxx,"""{\""genre\"":\""animation\""}"""
+24,he-man,He-Man,xxx,"""{\""genre\"":\""animation\""}"""
+25,nick-perry,Nick&Perry,xxx,"""{\""genre\"":\""animation\""}"""
+26,doremi,Doremi,xxx,"""{\""genre\"":\""animation\""}"""
+27,jester-aventurero, Jester El Aventurero,xxx,"""{\""genre\"":\""animation\""}"""
+28,sailor-moon,Sailor Moon,xxx,"""{\""genre\"":\""animation\""}"""
+29,megaman-nt,Megaman NT,xxx,"""{\""genre\"":\""animation\""}"""
+30,alfred-j-kwak,Alfred J Kwak,xxx,"""{\""genre\"":\""animation\""}"""
+31,bandolero,Bandolero,xxx,"""{\""genre\"":\""animation\""}"""
+32,chicho-terremoto,Chico Terremoto,xxx,"""{\""genre\"":\""animation\""}"""
+33,pantera-rosa,La Pantera Rosa,xxx,"""{\""genre\"":\""animation\""}"""
+34,banner-flappy,"Banner y Flappy",xxx,"""{\""genre\"":\""animation\""}"""
+35,jackie-nuca,Jackie y Nuca,xxx,"""{\""genre\"":\""animation\""}"""
+36,dragones-mazmorras,Dragones y Mazmorras,xxx,"""{\""genre\"":\""animation\""}"""
+37,azuki-chan,Azuki,xxx,"""{\""genre\"":\""animation\""}"""
+38,abeja-maya,La Abeja Maya,xxx,"""{\""genre\"":\""animation\""}"""
+39,pingu,Pingu,xxx,"""{\""genre\"":\""animation\""}"""
+40,tintin,Tintin,xxx,"""{\""genre\"":\""animation\""}"""
+41,yaiba,Yaiba,xxx,"""{\""genre\"":\""animation\""}"""
+42,ley-ueki,Ley de Ueki,xxx,"""{\""genre\"":\""animation\""}"""
+43,dartacan-2,El retorno de D'Artacan,xxx,"""{\""genre\"":\""animation\""}"""
+44,inuyasha,Inuyasha,xxx,"""{\""genre\"":\""animation\""}"""
+45,,,,
+46,,,,
+47,,,,
+48,,,,
+49,,,,
+50,,,,
+51,,,,
+52,,,,
+53,,,,
+54,,,,
+55,,,,
+56,,,,
+57,,,,
+58,,,,
+59,,,,
+60,,,,
+61,,,,
+62,,,,
+63,,,,
+64,,,,
+65,,,,
+66,,,,
+67,,,,
+68,,,,
+69,,,,
+70,,,,
